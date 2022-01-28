@@ -24,3 +24,11 @@ A concrete workspace associated with a user
 |template|string|The template name on which this workspace is based|
 |user|string|The user ID based on which AuthN/Z will be done|
 |url|string|The Operator may fill this field with the URL where the workspace is available (not implemented yet)|
+
+# Used technologies in Cluster
+
+Our default implementation is using these technologies:
+
+* oauth2-proxy as a reverse proxy to handle trafic to the running workspace container https://oauth2-proxy.github.io/oauth2-proxy/
+* keycloak for authentication/authorization https://www.keycloak.org/
+
