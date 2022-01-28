@@ -13,3 +13,14 @@ A template describing a specific type of a workspace.
 |port|integer|port to expose|
 |instances|integer|Max number of instances. Currently will be eagerly launched even without workspace requests (will change)|
 |host|string|Domain where the workspaces will be available|
+
+## Workspace
+
+A concrete workspace associated with a user
+
+|Property|Type|Used for|
+|---|---|---|
+|name|string|Used to identify the workspace|
+|template|string|The template name on which this workspace is based|
+|user|string|The user ID based on which AuthN/Z will be done|
+|url|string|The Operator may fill this field with the URL where the workspace is available (not implemented yet)|
