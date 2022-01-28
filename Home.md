@@ -18,3 +18,4 @@ In `configmap-oauth2proxy-keycloak.yaml` adjust the `oidc_issuer_url` to your Ke
 7. Adjust the `user`s in `coffee-workspace-*.yaml`-files in `demo/k8s/demo-k8s-yaml/` to have an email-address of a user you want to test with.
 8. Launch the Theia.Cloud Operator from your IDE (in Eclipse you may use the `Main with Logging` or `Main` launch configs)
 9. Finally apply a sample workspace to start it `kubectl apply -f demo/k8s/demo-k8s-yaml/coffee-workspace-1.yaml`
+10. Check the Ingress in the `theiacloud` namespace to find the workspace URL
