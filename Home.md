@@ -1,3 +1,11 @@
+# About
+
+Theia.Cloud's goal is to allow users to easily start workspaces for their users. 
+
+Currently the project is in a very early phase, meaning lots of prototyping and drastic change is going on. 
+
+See [[Next steps|Next Steps]] for what is next on the agenda. 
+
 # Initial Setup Theia.Cloud
 
 1. Set up your [[Kubernetes Environment|Kubernetes Setup]]
