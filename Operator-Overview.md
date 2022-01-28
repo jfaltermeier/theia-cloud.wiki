@@ -32,3 +32,6 @@ Our default implementation is using these technologies:
 * oauth2-proxy as a reverse proxy to handle trafic to the running workspace container https://oauth2-proxy.github.io/oauth2-proxy/
 * keycloak for authentication/authorization https://www.keycloak.org/
 
+# Workspace Deployment
+
+A workspace deployment consists of two containers. The first container is the IDE. The second container is the oauth2-proxy which acts as a reverse-proxy for the IDE. The oauth2-proxy is further configured via three config maps. The first map simply adds some template HTMLs for login and error cases. The second config map has the configuration for authenticating against KeyCloak. Finally the third configmap is used to update the allowed email addresses which are accepted. Via this third map we restrict access to the user defined in the Workspace resource. 
