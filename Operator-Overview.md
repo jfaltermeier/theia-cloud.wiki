@@ -1,1 +1,15 @@
 The Theia.Cloud Operator listens for changes to custom resources inside the cluster. With those custom resources clients may trigger the creation/deletion/handling of workspaces. The Operator is responsible for handling all things that are related to the Kubernetes-Resources for workspaces. 
+
+# Custom Resources
+
+## Template
+
+A template describing a specific type of a workspace. 
+
+|Property|Type|Used for|
+|---|---|---|
+|name|string|Used to identify the template|
+|image|string|The container image launched in every workspace of this template type|
+|port|integer|port to expose|
+|instances|integer|Max number of instances. Currently will be eagerly launched even without workspace requests (will change)|
+|host|string|Domain where the workspaces will be available|
